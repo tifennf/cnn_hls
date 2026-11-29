@@ -1,5 +1,6 @@
-#include <stdio.h> 
+#include <stdio.h>
 
+// Load weights for each layer
 void InitHostMem(float *Layer1_Weights_CPU,float *Layer2_Weights_CPU,float *Layer3_Weights_CPU,float *Layer4_Weights_CPU)
 {
 	// initial layer 1 weight
@@ -35,6 +36,7 @@ void InitHostMem(float *Layer1_Weights_CPU,float *Layer2_Weights_CPU,float *Laye
 	}
 }
 
+// Feed CNN
 void readIn(float *layer1)
 {
 	FILE *fp;
@@ -46,6 +48,7 @@ void readIn(float *layer1)
 	}
 }
 
+// Get result from CNN
 void output(double *final)
 {
 	FILE *fp=0;
